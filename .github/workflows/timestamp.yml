@@ -1,0 +1,21 @@
+name: Timestamp Narasi
+on: workflow_dispatch
+jobs:
+  timestamp:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: pip install openai-whisper
+      - run: |
+          FILE=$(find . -type f \( -iname "*.mp3" -o -iname "*.wav" -o -iname "*.m4a" \) | head -n 1)
+          if [ -z "$FILE" ]; then echo "Audio tidak ditemukan"; exit 1; fi
+          echo "Memakai: $FILE"
+          whisper "$FILE" --model small --language en --word_timestamps True --max_words_per_line 1 --output_format srt --output_dir out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: timestamp
+          path: out/
