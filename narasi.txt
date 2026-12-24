@@ -1,1 +1,9 @@
-So there's an animal out there pooping cubes. Actual cubes. It's the wombat, and no, its butt isn't square. That'd be weird. The magic happens in its intestines, where some parts of the wall stretch more than others, slowly squeezing everything into little blocks.
+A wolf pack can surround a deer without anyone calling the shots. No leader barking orders, no secret plan.
+
+But first, they need the deer to run. A deer that stands its ground is dangerous, with sharp hooves that can crack a skull. So the wolves poke. They rush in, back off, and watch. Is it limping? Is it slow? Is it tired?
+
+Now here's the wild part. When scientists simulated this on a computer, each wolf only needed two rules. One: get close to the prey, but not too close. Two: once you're there, spread away from the other wolves. That's it. Follow those, and boom, a circle appears all by itself.
+
+So the deer turns to face one wolf... and there's another one right behind it.
+
+And still, most hunts fail. All that teamwork, and dinner often just runs away.
